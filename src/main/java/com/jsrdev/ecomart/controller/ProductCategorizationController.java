@@ -66,6 +66,4 @@ public class ProductCategorizationController {
 
         return enc.countTokens(system + user);
     }
-
-
 }
